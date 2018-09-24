@@ -18,4 +18,6 @@ Las funcionalidades generales de SISGA son:
 1. Generación de archivo PDF de un acta siempre y cuando esté Aprobada.	
 1. Informe de actas clasificado por fechas, estados y número de días entre su creación y su aprobación.
 
+![My Unicorn](https://jumanja.net/SISGA/docs/img/00_diag_integ_cas.png)
+
 [[Acerca de ...|acerca-de]]
