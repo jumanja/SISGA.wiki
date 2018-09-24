@@ -1,6 +1,6 @@
 # Bienvenido(a) al wiki de SISGA!
 
-## En este wiki iniciaremos la documentación requerida para nuestro proyecto.
+En este wiki iniciaremos la documentación requerida para nuestro proyecto.
 
 Las funcionalidades generales de SISGA son:
 
