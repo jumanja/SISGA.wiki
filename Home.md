@@ -22,3 +22,4 @@ Las funcionalidades generales de SISGA son:
 ## Información para el Usuario
 ## Información Técnica
 ## Información para el Proyecto
+## Acerca de ...
