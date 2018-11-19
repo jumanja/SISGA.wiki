@@ -22,17 +22,13 @@ Las funcionalidades generales de SISGA son:
 
 [[Acerca de ...|acerca-de]]
 
-Para acceder al sistema: 
-[[http:/jumanja/SISGA|http:/jumanja/SISGA]]
+[Acceder al Sistema SISGA](http:/jumanja/SISGA)
 
-Para Ver el Manual de usuario: [[http:/jumanja/SISGA/docs/manual_usuario]|http:/jumanja/SISGA/docs/manual_usuario]]
+[Manual de usuario](http:/jumanja/SISGA/docs/manual_usuario)
 
-Para Ver el Manual de administrador:
-[[http:/jumanja/SISGA/docs/manual_admin]|http:/jumanja/SISGA/docs/manual_admin]]
+[Manual de administrador:](http:/jumanja/SISGA/docs/manual_admin)
 
-Para Ver el Manual Técnico:
-[[http:/jumanja/SISGA/docs/manual_tecnico]|http:/jumanja/SISGA/docs/manual_tecnico]]
+[Manual Técnico:](http:/jumanja/SISGA/docs/manual_tecnico)
 
-Para Ver el Manual de Proyecto:
-[[http:/jumanja/SISGA/docs/index.html]|http:/jumanja/SISGA/docs/index.html]
-
+Para Ver el :
+[Manual de Proyecto:](http:/jumanja/SISGA/docs)
