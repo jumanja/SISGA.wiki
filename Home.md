@@ -34,5 +34,5 @@ Para Ver el Manual Técnico:
 [[http:/jumanja/SISGA/docs/manual_tecnico]|http:/jumanja/SISGA/docs/manual_tecnico]]
 
 Para Ver el Manual de Proyecto:
-[[http:/jumanja/SISGA/docs]|http:/jumanja/SISGA/docs]
+[[http:/jumanja/SISGA/docs/]|http:/jumanja/SISGA/docs/]
 
