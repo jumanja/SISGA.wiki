@@ -18,6 +18,21 @@ Las funcionalidades generales de SISGA son:
 1. Generación de archivo PDF de un acta siempre y cuando esté Aprobada.	
 1. Informe de actas clasificado por fechas, estados y número de días entre su creación y su aprobación.
 
-![Diagrama Integrado de Casos de Uso](https://jumanja.net/SISGA/docs/img/00_diag_integ_casV2.png)
+![Diagrama Integrado de Casos de Uso](https://jumanja.net/SISGA/docs/img/00_diag_integ_casV3.png)
 
 [[Acerca de ...|acerca-de]]
+
+Para acceder al sistema: 
+[[http:/jumanja/SISGA]|http:/jumanja/SISGA]
+
+Para Ver el Manual de usuario: [[http:/jumanja/SISGA/docs/manual_usuario]|http:/jumanja/SISGA/docs/manual_usuario]
+
+Para Ver el Manual de administrador:
+[[http:/jumanja/SISGA/docs/manual_admin]|http:/jumanja/SISGA/docs/manual_admin]
+
+Para Ver el Manual Técnico:
+[[http:/jumanja/SISGA/docs/manual_tecnico]|http:/jumanja/SISGA/docs/manual_tecnico]
+
+Para Ver el Manual de Proyecto:
+[[http:/jumanja/SISGA/docs]|http:/jumanja/SISGA/docs]
+
